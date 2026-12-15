@@ -1,0 +1,4 @@
+task,obstacle_m,command_m_s,succeeded,trials,finished,fell_or_left,maneuver,recovered,bar_contacts,median_exit_s,median_farthest_x_m,median_lowest_root_at_obstacle_m
+step,0.1,0.32,0,16,0,0,0,0,,,0.4388217329978943,
+step,0.1,0.4,0,16,0,0,0,0,,,0.42354100942611694,
+step,0.1,0.48,0,16,0,0,0,0,,,0.42382919788360596,

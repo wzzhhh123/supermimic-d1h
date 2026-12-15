@@ -1,0 +1,4 @@
+task,obstacle_m,command_m_s,succeeded,trials,finished,finished_on_wheels,held_one_second_after_exit,fell_or_left,fell_over,low_base,left_course,maneuver,recovered,bar_contacts,median_exit_s,median_peak_climb_speed_m_s,median_farthest_x_m,median_lowest_root_at_obstacle_m,median_landing_peak_speed_m_s,median_landing_speed_rmse_m_s,median_landing_tilt_rms_deg,median_time_to_stable_s
+step,0.1,0.32,16,16,16,16,16,0,0,0,0,16,16,,3.05,1.3955845832824707,2.4281227588653564,0.450935959815979,1.3955845832824707,0.8402657673647551,11.866635924658247,2.42
+step,0.1,0.4,16,16,16,16,16,0,0,0,0,16,16,,2.94,1.3686432838439941,2.8345541954040527,0.4148938059806824,1.378262996673584,0.791639359394007,11.185832844507972,0.98
+step,0.1,0.48,16,16,16,16,16,0,0,0,0,16,16,,2.54,1.4962184429168701,3.254422187805176,0.37493202090263367,1.5186576843261719,0.8598106202041503,11.725038712000618,0.96

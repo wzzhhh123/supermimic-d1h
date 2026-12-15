@@ -1,0 +1,8 @@
+{
+  "warm_start_checkpoint": "/root/supermimic_ws/supermimic/logs/SuperMimic-Jump-D1H/2026-12-11_00-00-50/snapshots/1500",
+  "source_iterations": 1500,
+  "additional_iterations": 2000,
+  "num_envs": 1024,
+  "wm_batch_size": 512,
+  "policy_lr": 0.0001
+}

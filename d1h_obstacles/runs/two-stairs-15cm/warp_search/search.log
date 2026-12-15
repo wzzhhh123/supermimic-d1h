@@ -1,0 +1,358 @@
+/root/supermimic_ws/supermimic/.venv/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Setting seed: 4948
+Warp 1.19.0 initialized:
+   CUDA Toolkit 13.4, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4070 Laptop GPU" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.19.0
+Module mujoco_warp._src.smooth 368b5b3 load on device 'cuda:0' took 3.37 ms  (cached)
+Module _nxn_broadphase__locals__kernel_9b43d028 9b43d02 load on device 'cuda:0' took 2.15 ms  (cached)
+Module _nxn_broadphase__locals__kernel_9b43d028 8a73436 load on device 'cuda:0' took 2.09 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_9c8e1741 9c8e174 load on device 'cuda:0' took 2.32 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_bf094551 bf09455 load on device 'cuda:0' took 2.17 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_971e8c7e 971e8c7 load on device 'cuda:0' took 2.35 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_d71d2347 d71d234 load on device 'cuda:0' took 4.37 ms  (cached)
+Module mujoco_warp._src.constraint 9feb269 load on device 'cuda:0' took 2.17 ms  (cached)
+Module _friction_dof__locals__kernel_a671f892 a671f89 load on device 'cuda:0' took 2.59 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_b16a8fba b16a8fb load on device 'cuda:0' took 3.74 ms  (cached)
+Module _efc_contact_init__locals__kernel_d9678d2d d9678d2 load on device 'cuda:0' took 2.09 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_ceb90aa4 938fc71 load on device 'cuda:0' took 5.49 ms  (cached)
+Module _efc_contact_update__locals__kernel_4bc19592 4bc1959 load on device 'cuda:0' took 2.09 ms  (cached)
+Module _transmission__locals__kernel_dea7390e dea7390 load on device 'cuda:0' took 3.94 ms  (cached)
+Module mujoco_warp._src.sensor 1d54d75 load on device 'cuda:0' took 4.15 ms  (cached)
+Module _contact_match_builder__locals___contact_match_59c1d3f7 59c1d3f load on device 'cuda:0' took 2.84 ms  (cached)
+Module _contact_sort__locals__contact_sort_1dbb9fb1 e520e9c load on device 'cuda:0' took 2.44 ms  (cached)
+Module mujoco_warp._src.forward 3460a44 load on device 'cuda:0' took 3.59 ms  (cached)
+Module mujoco_warp._src.passive f8d2cbe load on device 'cuda:0' took 2.13 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_b4e42e33 b4e42e3 load on device 'cuda:0' took 2.06 ms  (cached)
+Module _qfrc_actuator__locals__kernel_cc8a1793 cc8a179 load on device 'cuda:0' took 3.50 ms  (cached)
+Module _qfrc_smooth__locals__kernel_4258d405 4258d40 load on device 'cuda:0' took 3.16 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_7fdf9176 7fdf917 load on device 'cuda:0' took 3.97 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_31501f85 f19b140 load on device 'cuda:0' took 117.58 ms  (cached)
+Module _solve_init_dof__locals__kernel_4325d1f1 4325d1f load on device 'cuda:0' took 2.34 ms  (cached)
+Module mujoco_warp._src.solver 9038ac5 load on device 'cuda:0' took 1.97 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_2e65f13c 2e65f13 load on device 'cuda:0' took 3.37 ms  (cached)
+Module mul_m_kernel__locals___mul_m_9ad4deba 9ad4deb load on device 'cuda:0' took 2.95 ms  (cached)
+Module _update_constraint_efc__locals__kernel_c81c55ec c81c55e load on device 'cuda:0' took 1.94 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_6c991556 6c99155 load on device 'cuda:0' took 2.76 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_ac53feb7 ac53feb load on device 'cuda:0' took 3.31 ms  (cached)
+Module _update_gradient_grad__locals__kernel_6b3af6f7 6b3af6f load on device 'cuda:0' took 4.42 ms  (cached)
+Module _update_gradient_JTDAJ_dense_tiled__locals__kernel_faf9e5ae cb289d8 load on device 'cuda:0' took 5.52 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_4d30d212 292f15f load on device 'cuda:0' took 117.43 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_f85a518f c272034 load on device 'cuda:0' took 4.74 ms  (cached)
+Module _update_constraint_efc__locals__kernel_00702e1f 00702e1 load on device 'cuda:0' took 1.77 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_172acb34 172acb3 load on device 'cuda:0' took 2.40 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d748dfc6 d748dfc load on device 'cuda:0' took 2.84 ms  (cached)
+Module _update_gradient_grad__locals__kernel_1403d5a7 1403d5a load on device 'cuda:0' took 3.05 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_52e14afc 711ccbd load on device 'cuda:0' took 208.88 ms  (cached)
+Module _solve_done__locals__kernel_3c8d4e70 3c8d4e7 load on device 'cuda:0' took 3.49 ms  (cached)
+Module _cfrc_ext_contact__locals__kernel_b7525636 b752563 load on device 'cuda:0' took 3.41 ms  (cached)
+Module mujoco_warp._src.derivative ec9c82d load on device 'cuda:0' took 3.70 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_5819db2b 5819db2 load on device 'cuda:0' took 2.78 ms  (cached)
+Module _next_time_builder__locals___next_time_362dd14b 362dd14 load on device 'cuda:0' took 2.09 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_fa66aaf1 fa66aaf load on device 'cuda:0' took 2.15 ms  (cached)
+Module reset_data__locals__reset_M_a63080fa a63080f load on device 'cuda:0' took 2.12 ms  (cached)
+Module reset_data__locals__reset_mocap_3106e936 3106e93 load on device 'cuda:0' took 2.56 ms  (cached)
+Module reset_data__locals__reset_contact_960ffeb8 960ffeb load on device 'cuda:0' took 2.99 ms  (cached)
+Module reset_data__locals__reset_sleep_f1d78fb1 f1d78fb load on device 'cuda:0' took 3.39 ms  (cached)
+Module reset_data__locals__reset_nworld_95181980 9518198 load on device 'cuda:0' took 3.18 ms  (cached)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 768    |
+| Environment device     | cuda:0 |
+| Environment seed       | 4948   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++--------+----------------------------+
+| Index  | Name                       |
++--------+----------------------------+
+|   0    | reset_base                 |
+|   1    | reset_robot_joints         |
++--------+----------------------------+
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-----------+---------------------------+
+|   Index   | Name                      |
++-----------+---------------------------+
+|     0     | foot_friction             |
++-----------+---------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++--------+--------------------+
+| Index  | Field Name         |
++--------+--------------------+
+|   0    | geom_friction      |
++--------+--------------------+
+
+Module repeat_array_kernel_bf2974d2 5bebf3d load on device 'cuda:0' took 2.73 ms  (cached)
+[INFO] <CommandManager> contains 1 active terms.
++----------------------------+
+|    Active Command Terms    |
++-------+-------+------------+
+| Index | Name  |    Type    |
++-------+-------+------------+
+|   0   | twist | HopCommand |
++-------+-------+------------+
+
+[INFO] <ActionManager> contains 2 active terms.
++--------------------------------+
+| Active Action Terms (shape: 8) |
++--------+---------+-------------+
+| Index  | Name    |   Dimension |
++--------+---------+-------------+
+|   0    | legs    |           6 |
+|   1    | wheels  |           2 |
++--------+---------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (39,)) |
++-----------+----------------------------------+------------+
+|   Index   | Name                             |   Shape    |
++-----------+----------------------------------+------------+
+|     0     | base_lin_vel                     |    (3,)    |
+|     1     | base_ang_vel                     |    (3,)    |
+|     2     | projected_gravity                |    (3,)    |
+|     3     | joint_pos                        |    (6,)    |
+|     4     | joint_vel                        |    (8,)    |
+|     5     | actions                          |    (8,)    |
+|     6     | command                          |    (3,)    |
+|     7     | course                           |    (5,)    |
++-----------+----------------------------------+------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (39,)) |
++-----------+----------------------------------+-------------+
+|   Index   | Name                             |    Shape    |
++-----------+----------------------------------+-------------+
+|     0     | base_lin_vel                     |     (3,)    |
+|     1     | base_ang_vel                     |     (3,)    |
+|     2     | projected_gravity                |     (3,)    |
+|     3     | joint_pos                        |     (6,)    |
+|     4     | joint_vel                        |     (8,)    |
+|     5     | actions                          |     (8,)    |
+|     6     | command                          |     (3,)    |
+|     7     | course                           |     (5,)    |
++-----------+----------------------------------+-------------+
+
+[INFO] <TerminationManager> contains 4 active terms.
++--------------------------------+
+|    Active Termination Terms    |
++-------+-------------+----------+
+| Index | Name        | Time Out |
++-------+-------------+----------+
+|   0   | time_out    |   True   |
+|   1   | fell_over   |  False   |
+|   2   | low_base    |  False   |
+|   3   | left_course |  False   |
++-------+-------------+----------+
+
+[INFO] <RewardManager> contains 14 active terms.
++-----------------------------------------+
+|           Active Reward Terms           |
++-------+------------------------+--------+
+| Index | Name                   | Weight |
++-------+------------------------+--------+
+|   0   | track_linear_velocity  |    4.5 |
+|   1   | upright                |   0.85 |
+|   2   | dof_pos_limits         |   -1.0 |
+|   3   | action_rate_l2         | -0.075 |
+|   4   | track_angular_velocity |   0.28 |
+|   5   | route                  |   0.85 |
+|   6   | height                 |    1.2 |
+|   7   | progress               |    1.1 |
+|   8   | fall_penalty           |  -12.0 |
+|   9   | wheel_support          |    1.0 |
+|   10  | wheel_progress         |    3.0 |
+|   11  | step_body_contact      |  -10.0 |
+|   12  | hop_overspeed          |   -7.0 |
+|   13  | landing_stability      |   -2.0 |
++-------+------------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <MetricsManager> contains 1 active terms.
++-------------------------+
+|   Active Metrics Terms  |
++-------+-----------------+
+| Index | Name            |
++-------+-----------------+
+|   0   | mean_action_acc |
++-------+-----------------+
+
+[INFO] <NullRecorderManager> (inactive)
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ('actor',)
+	 critic :  ('critic',)
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=39, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=39, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Setting seed: 4948
+capture 768 tensor([[-0.3659,  0.0000,  0.4414,  0.9961,  0.0141, -0.0862,  0.0084],
+        [-0.3695,  0.0000,  0.4391,  0.9963,  0.0109, -0.0844,  0.0068],
+        [-0.3655,  0.0000,  0.4370,  0.9961,  0.0134, -0.0847,  0.0183]],
+       device='cuda:0')
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+0 1.5669962167739868 1.3390464782714844
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+winner [1.624744176864624, 1.258341670036316, 1.6676108837127686] stable [0.0, 0.0, 0.0] mid [0.0, 0.0, 0.0] peaks [1.5648202896118164, 1.5696390867233276, 1.5529612302780151] end pos [[0.6008535623550415, 0.01310501154512167, 0.41527798771858215], [0.7322367429733276, -0.07862741500139236, 0.413941353559494], [0.6313516497612, -0.01228400506079197, 0.41847196221351624]]
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+3 3.3731637001037598 1.7113800048828125
+winner [1.3070915937423706, 3.707792043685913, 3.1921634674072266] stable [0.0, 12.0, 10.0] mid [9.0, 7.0, 7.0] peaks [1.288941740989685, 1.288670539855957, 1.2793081998825073] end pos [[0.45467057824134827, 0.17960482835769653, 0.4188843071460724], [0.5927533507347107, 0.06434021890163422, 0.5212308764457703], [0.38018926978111267, 0.055425047874450684, 0.5217950344085693]]
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+6 4.60591459274292 2.945361375808716
+winner [4.403103351593018, 5.22260046005249, 3.1834115982055664] stable [27.0, 39.0, 19.0] mid [6.0, 7.0, 6.0] peaks [1.525542974472046, 1.5659270286560059, 1.52303946018219] end pos [[0.9165981411933899, -0.056544505059719086, 0.5194289684295654], [1.410600185394287, -0.06374236941337585, 0.56235671043396], [1.4890484809875488, -0.05750306323170662, 0.4040849208831787]]
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+9 5.013813018798828 4.079851150512695
+winner [5.587435722351074, 3.472789764404297, 3.2193984985351562] stable [44.0, 23.0, 19.0] mid [7.0, 6.0, 7.0] peaks [1.504873514175415, 1.4813423156738281, 1.4518297910690308] end pos [[1.2841720581054688, 0.0700128898024559, 0.6381726264953613], [1.6137709617614746, 0.10743952542543411, 0.4016804099082947], [1.6176682710647583, 0.09299060702323914, 0.3950399160385132]]
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+12 5.612131118774414 5.182616233825684
+winner [5.069504261016846, 5.55227518081665, 5.219439506530762] stable [38.0, 44.0, 40.0] mid [6.0, 6.0, 7.0] peaks [1.4437252283096313, 1.4586149454116821, 1.430007815361023] end pos [[1.0297901630401611, -0.0017273338744416833, 0.5275511741638184], [1.5029293298721313, -0.009430690668523312, 0.5685697197914124], [1.0502592325210571, -0.01184574794024229, 0.5521249771118164]]
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+15 5.649655342102051 5.15346097946167
+winner [5.572603225708008, 5.647101879119873, 4.983886241912842] stable [47.0, 47.0, 37.0] mid [6.0, 6.0, 7.0] peaks [1.4437257051467896, 1.4579113721847534, 1.430007815361023] end pos [[1.1391258239746094, -0.004593525547534227, 0.5995926260948181], [1.238567590713501, -0.011662867851555347, 0.6270449161529541], [0.9902907013893127, -0.014618510380387306, 0.5205146670341492]]
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+18 5.649655342102051 5.302218914031982
+winner [5.406782150268555, 5.3391337394714355, 4.984599590301514] stable [43.0, 41.0, 37.0] mid [6.0, 6.0, 7.0] peaks [1.443725824356079, 1.458809494972229, 1.4300072193145752] end pos [[1.087972640991211, -0.0005058179958723485, 0.5704823136329651], [1.5398231744766235, -0.01058683730661869, 0.5324085354804993], [0.9905812740325928, -0.014182614162564278, 0.5206118226051331]]
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+21 5.712276458740234 5.502636432647705
+winner [5.327224254608154, 5.71464729309082, 5.440610408782959] stable [40.0, 46.0, 43.0] mid [7.0, 7.0, 7.0] peaks [1.4507136344909668, 1.4467599391937256, 1.4368454217910767] end pos [[1.5328872203826904, 0.020948028191924095, 0.5482750535011292], [1.3934367895126343, 0.02727825939655304, 0.6310012340545654], [1.102795124053955, 0.013536542654037476, 0.5827661752700806]]
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+24 5.712276458740234 5.565875053405762
+winner [5.642552375793457, 5.590480804443359, 5.686056137084961] stable [46.0, 46.0, 46.0] mid [7.0, 7.0, 7.0] peaks [1.4507142305374146, 1.4467604160308838, 1.4368456602096558] end pos [[1.2138906717300415, 0.011503946036100388, 0.6218480467796326], [1.1784076690673828, 0.016191929578781128, 0.6056880950927734], [1.2618157863616943, 0.006394672207534313, 0.631097137928009]]
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+27 5.712276458740234 5.478487968444824
+winner [5.671143531799316, 5.6923980712890625, 5.333791732788086] stable [46.0, 46.0, 40.0] mid [7.0, 7.0, 7.0] peaks [1.450714349746704, 1.4467600584030151, 1.4368455410003662] end pos [[1.4558042287826538, 0.022470494732260704, 0.6051924228668213], [1.2957457304000854, 0.01474850531667471, 0.63523930311203], [1.536636233329773, 0.016321565955877304, 0.5447009801864624]]
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+30 5.712276458740234 5.5918989181518555
+winner [5.681948661804199, 4.002894401550293, 5.687941551208496] stable [46.0, 32.0, 46.0] mid [7.0, 7.0, 8.0] peaks [1.4507139921188354, 1.446760654449463, 1.4368456602096558] end pos [[1.276191234588623, 0.025522012263536453, 0.6338136196136475], [1.6486293077468872, 0.0366213358938694, 0.4126448333263397], [1.431520700454712, 0.022410951554775238, 0.6056292057037354]]
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+33 5.712276458740234 5.568578720092773
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+winner [5.663692474365234, 5.682060718536377, 4.994617938995361] stable [46.0, 46.0, 37.0] mid [7.0, 7.0, 8.0] peaks [1.4507142305374146, 1.4467601776123047, 1.436845302581787] end pos [[1.4631035327911377, 0.02255808562040329, 0.6012826561927795], [1.4502296447753906, 0.018905457109212875, 0.6093770265579224], [1.0018013715744019, 0.012491902336478233, 0.5212675929069519]]
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+36 5.712276458740234 5.55322265625
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+winner [3.894753932952881, 5.250080585479736, 5.089832782745361] stable [30.0, 39.0, 37.0] mid [7.0, 7.0, 7.0] peaks [1.4507139921188354, 1.4467599391937256, 1.4368454217910767] end pos [[1.664367437362671, 0.021754806861281395, 0.40598464012145996], [1.5548900365829468, 0.02381204441189766, 0.5323429703712463], [1.5785754919052124, 0.01396889053285122, 0.49095165729522705]]
