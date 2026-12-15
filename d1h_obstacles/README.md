@@ -22,8 +22,8 @@
 
 44 cm 净空下，0.40 和 0.48 m/s 的全部失败均由碰杆判定。46 cm 净空的代表回放中，机身基座高度从 46.5 cm 降到 33.5 cm，通过后恢复至约 46 cm。
 
-- 上台阶 [回放](../videos/03_obstacles_low_speed/step_2.5cm.mp4) · [模型](runs/20261211-150011/step/model_499.pt) · [评估数据](runs/20261211-150011/evaluation/step.csv)
-- 下蹲过杆 [回放](../videos/03_obstacles_low_speed/crouch_under_bar_46cm.mp4) · [模型](runs/20261211-150011/bar/model_499.pt) · [评估数据](runs/20261211-150011/evaluation/bar.csv)
+- 上台阶 [回放](../videos/02_obstacles_low_speed/step_2.5cm.mp4) · [模型](runs/20261211-150011/step/model_499.pt) · [评估数据](runs/20261211-150011/evaluation/step.csv)
+- 下蹲过杆 [回放](../videos/02_obstacles_low_speed/crouch_under_bar_46cm.mp4) · [模型](runs/20261211-150011/bar/model_499.pt) · [评估数据](runs/20261211-150011/evaluation/bar.csv)
 
 更高的台阶使用单独的 [10 cm 台阶实验](runs/step10-20261211-151244/README.md)。
 降低冲速并改善落台后前进的结果见 [10 cm 台阶稳速续训](runs/step10-smooth/README.md)。

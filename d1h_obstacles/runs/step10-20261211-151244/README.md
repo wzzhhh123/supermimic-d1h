@@ -19,7 +19,7 @@
 
 蹬伸策略使用两套评估种子，每套每档 16 次。按档统计的越障阶段峰值速度中位数约为 1.37–1.50 m/s。0.40 m/s 指令的代表性回放中，接近阶段平均实际速度约 0.49 m/s，蹬伸峰值约 1.37 m/s，双轮最低点同时升至离地约 13.1 cm。
 
-- [蹬伸上台阶回放](../../../videos/04_step_10cm/03_hop.mp4) · [旧模型回放](../../../videos/04_step_10cm/01_baseline.mp4) · [仅增加抬轮奖励的回放](../../../videos/04_step_10cm/02_adapted.mp4)
+- [蹬伸上台阶回放](../../../videos/03_step_10cm/03_hop.mp4) · [旧模型回放](../../../videos/03_step_10cm/01_baseline.mp4) · [仅增加抬轮奖励的回放](../../../videos/03_step_10cm/02_adapted.mp4)
 - [最终模型](hop/step/model_499.pt) · [蹬伸参考](hop_reference.json) · [评估 1](hop/evaluation/step.csv) · [评估 2](hop-holdout/evaluation/step.csv)
 
 ## 复现

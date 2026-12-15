@@ -32,7 +32,7 @@
 
 推荐全程稳速组。代表回放的最后 2 秒实测为 0.40–0.41 m/s。越障时还有短暂蹬伸加速，落台后很快恢复前进。
 
-- [平稳上台阶回放](../../../videos/04_step_10cm/04_smooth_step10.mp4) · [模型](slower/step/model_499.pt) · [运行参数](slower_reference.json)
+- [平稳上台阶回放](../../../videos/03_step_10cm/04_smooth_step10.mp4) · [模型](slower/step/model_499.pt) · [运行参数](slower_reference.json)
 - [同种子对照](baseline/evaluation/step.csv) · [稳速组评估](slower/evaluation/step.csv) · [稳速组独立复测](slower-holdout/evaluation/step.csv)
 
 ## 复现
